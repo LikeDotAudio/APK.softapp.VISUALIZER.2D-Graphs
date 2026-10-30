@@ -21,7 +21,7 @@ A standalone Git repository, mounted as a submodule at `PODS/POD.THIN/Softapps/V
 | `README.md` | This file |
 
 ### Where the screen actually lives
-The UI is the **Stats tab** of the Scanalyzer single-page app, `PODS/POD.THIN/Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front` — `src/components/StatsTab/StatsTab.tsx` (React + Recharts), tab id `stats`, labelled "2D". The launcher opens the built app at:
+The UI is the **Stats tab** of the Scanalyzer single-page app, `PODS/POD.THIN/Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front` — `src/components/StatsTab/StatsTab.tsx` (React + Recharts), tab id `stats`, labelled "2D". The launcher entry is a pointer — `display.json` `route` `#/scanalyzer-2d` — so it opens the OS window `PODS/POD.THIN/OS/Scanalyzer 2D/`, which frames the built app at:
 
 ```
 APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/stats
@@ -44,16 +44,16 @@ The same entry also exists in the OS tree as `PODS/POD.THIN/OS/Scanalyzer 2D/dis
 ---
 
 ## 🚀 Usage & Integration
-* **Web Portal Entry**: `…/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/stats` — the Scanalyzer "2D Graphs Visualizer" tile
+* **Web Portal Entry**: `#/scanalyzer-2d` (the OS window), framing `…/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/stats`
 * **Remote Repository**: https://github.com/LikeDotAudio/APK.softapp.VISUALIZER.2D-Graphs.git
 
-Nothing to build, run or test here; to change the screen, work in the Scanalyzer app and rebuild its `dist/`.
+Nothing to build, run or test here; to change the screen, work in the Scanalyzer app; the WEB.Frontend-Assets image builds its `dist/`.
 
 ---
 
 ## 🏛 Philosophy
 
-* **One app, many windows.** The OS files each Scanalyzer screen as its own display, and every one frames the same build with `?solo=1#/<tab>` rather than shipping a second copy of the view (`display.json` `app`; `Web_Front/src/soloWindow.ts`).
+* **One app, many windows.** The OS files each Scanalyzer screen as its own display, and every one frames the same build with `?solo=1#/<tab>` rather than shipping a second copy of the view (`OS/Scanalyzer 2D/display.json` `app`; this folder's `route`; `Web_Front/src/soloWindow.ts`).
 * **Push sideways, not inward.** In solo mode, "examine this" asks the shell to open the Examiner window instead of switching its own tab (`Web_Front/src/soloWindow.ts`).
 * **A manifest, not a module.** This repository declares where the screen is and what it takes in; the code lives in exactly one place.
 

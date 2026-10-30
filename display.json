@@ -7,7 +7,7 @@
   "stage": "10",
   "kind": "visualizer",
   "class": "execution",
-  "app": "APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html?solo=1#/stats",
+  "route": "#/scanalyzer-2d",
   "description": "EXECUTION: DEVICE UNDER TEST \u2014 Flat read distributions and 2D scatter plot statistics across whatever scope bar has narrowed the corpus to.",
   "topic": "APK.audio/Gui/Display/Scanalyzer_2D",
   "autostart": false

@@ -21,10 +21,9 @@ VISUALIZER.2D-Graphs holds no code. It is a manifest (`display.json`) naming one
 
 ## Where it breaks them
 
-- **The launcher opens a folder, not the screen.** Under `Softapps/` the catalogue reads `entry`
-  and `tech`, not `app` (`APP_MANIFEST` note, `PODS/POD.THIN/WEB.OsApi/SRC/server.py:2765`); this
-  manifest has no `entry`, so `walk_project()` (`:3842`) lists it as a `folder` app that opens the
-  directory. `PODS/POD.THIN/OS/Scanalyzer 2D/display.json` (id `Scanalyzer_2D`) frames the same URL and is what puts a window on the desktop (`list_displays()`, `PODS/POD.THIN/WEB.OsApi/SRC/server.py:610`, walks the OS tree only).
+- **A pointer, not a window.** The manifest carries `route` `#/scanalyzer-2d` (PLAN-3415.01) and no page, so the Launch Pad lists the folder and `OS.launchApp`
+  (`PODS/POD.THIN/OS/Window Manager/launch-app/launch-app.js`) opens `PODS/POD.THIN/OS/Scanalyzer 2D/display.json`, the window that frames
+  `?solo=1#/stats`. The folder only keeps the entry where people look for it.
 - **`arraysIn`, `dataOut`, `dataChannels` are read by nothing.** They are descriptive;
   `apkos/scanalyzer/handoff` is a `postMessage`, not an MQTT topic.
 
