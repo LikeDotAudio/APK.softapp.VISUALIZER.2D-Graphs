@@ -59,6 +59,9 @@ Nothing to build, run or test here; to change the screen, work in the Scanalyzer
 
 ---
 
+## 📚 Wiki
+The depth lives in the wiki: [Documentation/README.md](Documentation/README.md) — principles, architecture, delivery.
+
 ## 🛣 Plans
 Plans live only in the monorepo roadmap: `Documentation/🛣Roadmap/roadmap.htm`.
 
