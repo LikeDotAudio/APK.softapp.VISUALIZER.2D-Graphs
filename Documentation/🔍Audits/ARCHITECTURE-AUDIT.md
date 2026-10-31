@@ -25,6 +25,6 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 
 ## Findings
 1. **Good — single source.** The tile is generated from the OS display, not described twice. `README.md` ("The tile is generated from the OS display, not described here"). The previous copy drifted and was deleted (`git show 19a402a`).
-2. **Good — the change path is written down.** `README.md` § "Change it": edit `PODS/POD.THIN/OS/Scanalyzer 2D/display.json`, run `PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py`; moving the folder means changing the display's `launcher`.
+2. **Good — the change path is written down.** `README.md` § "Change it": edit `PODS/POD.THIN/OS/Scanalyzer 2D/display.json`, run `PODS/POD.THIN/WEB.OsApi/SRC/build_os_manifests.py`; moving the folder means changing the display's `launcher`.
 3. **Note — coupling is by folder name.** The OS display addresses this repo by path (`APK:Softapps/VISUALIZER/VISUALIZER.2D-Graphs`). That is the house launcher convention, not a defect; renaming the folder is a two-repo change and the README says so.
 4. Smoke: [SMOKE.md](../%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md) — PASS 1/1 (HEAD on origin).
