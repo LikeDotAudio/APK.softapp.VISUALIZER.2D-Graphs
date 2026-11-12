@@ -13,5 +13,11 @@ Nothing is built here. The tile reaches people in two ways, both from the OS dis
 - **Meets the standard — confirmed** — re-checked 2026-10-30: no `display.json` in this folder; the tile is generated from its OS display's `launcher` (`launcher_mirrors()` / `walk_project()` in `PODS/POD.THIN/WEB.OsApi/SRC/osapi/apps.py`), and running `apps.project_apps()` from `WEB.OsApi/SRC` still produces this folder's tile with its `route`. The walker path in README / ARCHITECTURE / PRINCIPLES was corrected from `SRC/server.py` (which now only imports it) to `SRC/osapi/apps.py`; relative links checked. Part of the OS Launch Pad.
 - **PR-04 / CC-06 Generated lane indexes current** (from the SDK/contracts audit) — the lane `INDEX.md` files and `Documentation/README.md` lane counts in HEAD were stale (e.g. Philosophy row title vs the page's H1, Audits/Roadmap counts 0 after the audit pages landed); regenerated with `python3 .apk.scripts/wiki.py <path>` and committed. Verified: `wiki.py --check` on all seven VISUALIZER repos — 0 with problems.
 
+## Delivered 2026-11-12
+
+From this repository's own commits (the commit message is the record):
+
+- wiki: lanes, README and smoke result refreshed (wiki.py + smoke.py) (`289a6af`)
+
 ## Releases
 - **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
