@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
-| [PRINCIPLES.md](PRINCIPLES.md) | Principles — VISUALIZER.2D-Graphs |
+| [CHARACTER.md](CHARACTER.md) | VISUALIZER.2D-Graphs character |
+| [PRINCIPLES.md](PRINCIPLES.md) | Principles, VISUALIZER.2D-Graphs |
 <!-- /wiki:index -->
